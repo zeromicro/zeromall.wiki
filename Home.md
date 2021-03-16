@@ -4,6 +4,11 @@ Welcome to the zeromall wiki!
 
 - [x] B2B2C: 基于 `go` + `go-zero` + `grpc` 实现的通用电商平台
 
+## Requirement: 
+
+- [项目依赖](https://github.com/zeromicro/zeromall/wiki/requirement)
+
+
 ## 开发环境搭建: 
 
 - [搭建开发环境](https://github.com/zeromicro/zeromall/wiki/setup-development)
