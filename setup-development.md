@@ -5,13 +5,13 @@
 - 搭建本地开发环境: 
 
 
-## 准备工作: 
+## 1. 准备工作: 
 
 - go 开发环境: 安装/配置
 - docker 环境搭建: 安装
 - protobuf 安装: 安装
 
-### go 安装: 
+### 1.1 go 安装: 
 
 - https://golang.org/dl/
 
@@ -19,12 +19,12 @@
 brew install go
 ```
 
-### docker: 
+### 1.2 docker 安装: 
 
 - https://docs.docker.com/engine/install/
 
 
-### protobuf: 
+### 1.3 protobuf 组件安装: 
 
 - https://github.com/zeromicro/zeromall/blob/main/Makefile.install.mk#L4
 
@@ -36,6 +36,31 @@ brew install go
 	go get -u -v github.com/gogo/protobuf/protoc-gen-gogo
 	go get -u -v github.com/gogo/protobuf/gogoproto
 ```
+
+## 2. 本项目代码拉取: 
+
+- 拉取代码: 
+
+```
+git clone git@github.com:zeromicro/zeromall.git
+
+
+
+```
+
+- 初始化依赖包: 
+
+
+```
+cd zeromall/
+
+go mod tidy -v
+
+```
+
+
+
+
 
 ## 启动中间件: 
 
