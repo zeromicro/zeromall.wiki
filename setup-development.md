@@ -62,9 +62,9 @@ go mod tidy -v
 
 
 
-## 启动中间件: 
+## 3. 启动中间件: 
 
-### etcd: 
+### 3.1 etcd: 
 
 - 用于 rpc 服务的服务发现
 - https://github.com/zeromicro/zeromall/blob/main/deploy/local/infra-kv-etcd.sh
@@ -77,13 +77,17 @@ go mod tidy -v
 
 
 
-### mysql: 
+### 3.2 mysql: 
 
 - 启动 docker 容器:
 
 
+### 3.3 redis: 
 
-### rabbitmq: 
+- 启动 docker 容器:
+
+
+### 3.4 rabbitmq: 
 
 - 消息队列, 启动 docker 容器: 
 - https://github.com/zeromicro/zeromall/blob/main/deploy/local/infra-mq-rabbitmq.yml#L12
@@ -93,9 +97,9 @@ go mod tidy -v
 ```
 
 
-## 单个业务 - 子服务启动顺序: 
+## 4. 单个业务 - 子服务启动顺序: 
 
-- 以 queue 服务为例:  `app/basic/queue/cmd/main.go`
+- 以 `queue` 服务为例:  `app/basic/queue/cmd/main.go`
 - 服务启动顺序: 
     - [x] `inner server`: 内部 rpc 服务(grpc)
     - [x] `outer server`: 对外 http api 服务
@@ -103,23 +107,27 @@ go mod tidy -v
     - [x] `job server`: 对内 job 服务(异步/定时任务)
 
 
-### rpc server: 
+### 4.1 rpc server: 
 
 - 先启动:
 - 需要预先启动 `etcd` docker 容器, 用于服务发现.
 - 其他3个服务, 默认可能会依赖 rpc server(inner) 启动. 
 
-### api server: 
+### 4.2 api server: 
 
 - 
 
-### admin server: 
+### 4.3 admin server: 
 
-- 
+- 系统管理后台 API
 
-### job server: 
+### 4.4 job server: 
 
-- 
+- 异步任务
+- 定时任务: 支持 cronjob
+
+
+
 
 
 
