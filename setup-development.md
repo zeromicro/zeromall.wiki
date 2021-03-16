@@ -39,22 +39,33 @@ brew install go
 
 ## 2. 本项目代码拉取: 
 
-- 拉取代码: 
+- 初始化项目
 
 ```
+
+# clone repo:
 git clone git@github.com:zeromicro/zeromall.git
 
-
-
-```
-
-- 初始化依赖包: 
-
-
-```
+# enter project root:
 cd zeromall/
 
+# install require pkg:
+make go.mod.tidy
 go mod tidy -v
+
+```
+
+
+- 开发环境配置 git-pre-commit-hook:
+
+```bash
+
+# 安装依赖工具:
+brew install pre-commit
+
+# 会自动添加 hook 文件到: .git/hooks/pre-commit
+pre-commit install
+
 
 ```
 
