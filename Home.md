@@ -6,8 +6,14 @@ Welcome to the zeromall wiki!
 
 ## 开发环境搭建: 
 
-- 
+- [搭建开发环境](https://github.com/zeromicro/zeromall/wiki/setup-development)
 
-## 
+### 示例服务: 
+
+- [app/basic/demo 示例服务](https://github.com/zeromicro/zeromall/wiki/demo-service)
+
+### 项目目录结构: 
+
+- [项目目录结构](https://github.com/zeromicro/zeromall/wiki/project-structure)
 
 
