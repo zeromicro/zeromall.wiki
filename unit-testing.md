@@ -9,9 +9,14 @@
 - 数据资源操作: CRUD
 - 示例: 
 
+
+
 ## Domain 层:
 
 - 业务逻辑
+- 示例: 
+    - [app/basic/queue/internal/domain/queue/block_test.go](https://github.com/zeromicro/zeromall/blob/main/app/basic/queue/internal/domain/queue/block_test.go#L9)
+    - [app/basic/queue/internal/domain/queue/queue_test.go](https://github.com/zeromicro/zeromall/blob/main/app/basic/queue/internal/domain/queue/queue_test.go#L14)
 
 ## proto 层:
 
