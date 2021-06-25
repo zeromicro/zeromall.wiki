@@ -6,7 +6,7 @@
 - https://github.com/better-go/cookiecutter-go#generate-project-folder-structure
 - 参考 `cookiecutter-go` 生成的目录结构解释.
 
-## Q1: 新增微服务, 目录存放位置? 
+## Q2: 新增微服务, 目录存放位置? 
 
 - 用 goctl 生成api、rpc服务, 代码目录存放? 
 - zeromall 当前目录是基于: https://github.com/better-go/cookiecutter-go 这个脚手架创建的. 
