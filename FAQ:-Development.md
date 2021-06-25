@@ -5,6 +5,17 @@
 
 - https://github.com/better-go/cookiecutter-go#generate-project-folder-structure
 - 参考 `cookiecutter-go` 生成的目录结构解释.
+- 公共基础服务集合: 
+
+```
+zeromall/app/basic/
+```
+
+- 业务服务集合: 
+
+```
+zeromall/app/biz/
+```
 
 ## Q2: 新增微服务, 目录存放位置? 
 
@@ -30,29 +41,18 @@
 - `少说, 多做`. `不做事的人, 没有发言权`.
 
 
+## Q4: 开发方式?
+
+- PR 方式.
+- main 分支: 稳定分支
+- dev 分支: 开发分支. 
+- fork 后, 本地创建 dev 分支, 然后提交 PR. 
+- 先合并到 dev 分支, 稳定后, 合并到 main 分支. 
 
 
 
 
 
-
-
-
-
-
-
-
-- 公共基础服务集合: 
-
-```
-zeromall/app/basic/
-```
-
-- 业务服务集合: 
-
-```
-zeromall/app/biz/
-```
 
 
 
