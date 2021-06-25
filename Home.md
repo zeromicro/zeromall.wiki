@@ -12,6 +12,9 @@ Welcome to the zeromall wiki!
 ## 开发环境搭建: 
 
 - [搭建开发环境](https://github.com/zeromicro/zeromall/wiki/setup-development)
+- [开发环境 FAQ](https://github.com/zeromicro/zeromall/wiki/FAQ:-Development)
+    - 一些常见问题说明
+
 
 ### 示例服务: 
 
