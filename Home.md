@@ -19,6 +19,7 @@ Welcome to the zeromall wiki!
 ### 示例服务: 
 
 - [app/basic/demo 示例服务](https://github.com/zeromicro/zeromall/wiki/demo-service)
+- [app/basic/queue 队列服务]()
 
 ### 项目目录结构: 
 
