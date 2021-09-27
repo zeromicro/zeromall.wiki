@@ -9,6 +9,7 @@
 
 ### 基于 docker-compose: 
 
+- http://www.macrozheng.com/#/deploy/mall_swarm_deploy_docker
 - http://www.macrozheng.com/#/deploy/mall_deploy_docker_compose
 - https://github.com/macrozheng/mall/blob/master/document/docker/docker-compose-env.yml
 
